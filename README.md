@@ -5,7 +5,7 @@
 git init
 
 '''
-## rediger un commit
+## rediger un bon commit un commit
 '''
 Titre du commit
 
@@ -19,3 +19,7 @@ git push origin main
 
 '''
 
+## creation d'une branche
+'''bash
+git checkout -b nom_branch
+'''
