@@ -11,3 +11,11 @@ Titre du commit
 
 description de notre commit avec des information sur l'evolution du projet
 '''
+## envoyer un titr a l'origine
+'''bash
+git aadd
+git commit
+git push origin main
+
+'''
+
