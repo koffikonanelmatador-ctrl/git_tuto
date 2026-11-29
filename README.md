@@ -23,3 +23,4 @@ git push origin main
 '''bash
 git checkout -b nom_branch
 '''
+pour les bonne pratique ,on va integrer la notion de revue de code.pour cela ,on va creer une branche ,faire des modification ,les envoyer sur le depot distant ,puit creer un pull request pour demander une revue de code.
