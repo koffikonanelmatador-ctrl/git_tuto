@@ -7,14 +7,14 @@ git init
 '''
 ## rediger un bon commit un commit
 '''
-Titre du commit
+Titre du commit 
 
 description de notre commit avec des information sur l'evolution du projet
 '''
 ## envoyer un titr a l'origine
 '''bash
 git aadd
-git commit
+git commit "Titre du commit"
 git push origin main
 
 '''
